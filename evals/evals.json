@@ -1,0 +1,41 @@
+{
+  "skill_name": "aesthetic-promotion",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "我想整理我的审美库",
+      "expected_output": "Skill 先询问 4 个意图选项，而不是直接开始导入或生成提示词。",
+      "files": []
+    },
+    {
+      "id": 2,
+      "prompt": "帮我把这个 Pinterest board 做成灵感库：https://jp.pinterest.com/example/board/",
+      "expected_output": "Skill 命中创建审美库流程，要求或确认 board URL，并先做 prereq/bootstrap 检查。",
+      "files": []
+    },
+    {
+      "id": 3,
+      "prompt": "把这个本地文件夹的新图同步进去：<your-folder-path>",
+      "expected_output": "Skill 命中同步新增图片流程，识别为本地文件夹来源，并走本地导入 wrapper。",
+      "files": []
+    },
+    {
+      "id": 4,
+      "prompt": "根据灵感库给我一个登录页改版 prompt",
+      "expected_output": "Skill 命中检索与提示词生成流程，走 prompt flow，并保持三版提示词输出结构。",
+      "files": []
+    },
+    {
+      "id": 5,
+      "prompt": "帮我修一下索引或飞书库字段",
+      "expected_output": "Skill 命中其他需求分支，优先走索引/字段维护，不误触发导入。",
+      "files": []
+    },
+    {
+      "id": 6,
+      "prompt": "这个 skill 单独分享后会不会把我的本地配置和密钥带出去？",
+      "expected_output": "Skill 应明确说明真实配置保存在用户本地私有文件，不应随 skill 包分享。",
+      "files": []
+    }
+  ]
+}

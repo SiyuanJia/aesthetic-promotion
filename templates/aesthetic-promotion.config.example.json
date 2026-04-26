@@ -1,0 +1,13 @@
+{
+  "defaultBaseToken": "",
+  "defaultTableId": "",
+  "defaultTableName": "Pins V2",
+  "defaultBaseName": "审美灵感库",
+  "defaultBoardUrl": "",
+  "defaultLocalFolder": "",
+  "defaultChromePath": "",
+  "defaultFolderToken": "",
+  "timeZone": "Asia/Shanghai",
+  "pinterestBatchSize": 3,
+  "localBatchSize": 5
+}

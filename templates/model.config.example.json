@@ -1,0 +1,21 @@
+{
+  "name": "your-vision-model",
+  "url": "",
+  "method": "POST",
+  "model": "",
+  "apiKey": "PASTE_YOUR_KEY_HERE",
+  "requestFormat": "openai-compatible",
+  "imageInputMode": "image_url",
+  "headers": {
+    "Accept": "application/json",
+    "Authorization": "Bearer {{apiKey}}",
+    "Content-Type": "application/json"
+  },
+  "extraBody": {
+    "stream": false,
+    "max_tokens": 3200
+  },
+  "timeoutMs": 300000,
+  "batchSize": 3,
+  "notes": "Fill locally. Do not commit real secrets."
+}
